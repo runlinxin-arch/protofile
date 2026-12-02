@@ -31,7 +31,7 @@ export const profile = {
   email: "xinrunlin053@qq.com",
   socials: [
     { label: { zh: "Instagram · 占位", en: "Instagram · TBD" }, href: "#" },
-    { label: { zh: "GitHub", en: "GitHub" }, href: "https://github.com/runlinxin-arch/protofile" },
+    { label: { zh: "GitHub", en: "GitHub" }, href: "https://github.com/runlinxin-arch" },
   ],
   footerNote: { zh: "© MMXXV · 辛润林", en: "© MMXXV · Rain" } as L,
 };
